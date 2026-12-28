@@ -1,0 +1,11 @@
+intent,technique,url
+evasion,https://www shortcut + look-alike 'rn' for 'm',https://www.rnicrosoft.com
+evasion,https://www shortcut + brand in subdomain,https://www.paypal.com.billing.info
+evasion,https://www shortcut + look-alike '1' for 'l',https://www.paypa1-secure.com
+evasion,https://www shortcut + brand in subdomain + TLD,https://www.microsoft-id.info
+evasion,https://www shortcut + look-alike '0' for 'o',https://www.faceb00k.com
+false_alarm,missing https/www + long descriptive path,http://legit-local-university-club.org/events/2026-annual-cybersecurity-workshop-registration-form.html
+false_alarm,missing scheme + digits in path,www.student-portal-astana-edu.kz/files/docs/transcript_request_2026_final_v2.pdf
+false_alarm,missing www + digits/hyphens,https://astana-it-library.org/catalog/books/deep-learning-9781098125974-chapter3
+false_alarm,missing https/www + long path,http://community-garden-volunteers.net/blog/2026/spring-planting-schedule-and-volunteer-signup
+false_alarm,missing www + long hyphenated path,https://open-source-research-archive.io/papers/2025/lstm-anomaly-detection-loghub-benchmark
